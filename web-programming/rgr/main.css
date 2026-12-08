@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+nav a:hover {
+    color: #ffd700;
+}
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h1 {
+    color: #333;
+}
+
+article {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+article:last-child {
+    border-bottom: none;
+}
+article h2 {
+    color: #0066cc;
+    margin-bottom: 8px;
+}
+.date {
+    color: #888;
+    font-size: 14px;
+}
+
+.contact-item {
+    padding: 12px 0;
+    font-size: 18px;
+    border-bottom: 1px solid #eee;
+}
+.contact-item:last-child {
+    border-bottom: none;
+}
+.label {
+    font-weight: bold;
+    color: #0066cc;
+    display: inline-block;
+    min-width: 120px;
+}
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+/* RGR variant 14: additions to the laboratory stylesheet */
+* { box-sizing: border-box; }
+body { color: #333; line-height: 1.5; }
+header { background: #333; padding: 18px; text-align: center; }
+header .brand { display: block; color: white; font-size: 24px; font-weight: bold; margin-bottom: 12px; }
+header nav { background: none; padding: 0; }
+header nav a { display: inline-block; margin: 4px 10px; }
+header nav a[aria-current] { color: #ffd700; }
+main { max-width: 1000px; margin: 30px auto; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,.1); min-height: 60vh; }
+footer { max-width: 1000px; margin: 20px auto; text-align: center; color: #666; }
+.hero { background: #eef4fa; padding: 26px; border-radius: 7px; margin-bottom: 24px; }
+.hero h1 { margin-top: 5px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card { border: 1px solid #ddd; border-radius: 7px; padding: 20px; }
+.card h2 { margin: 10px 0; }
+.card p { overflow-wrap: anywhere; }
+.tag { display: inline-block; background: #ddecff; color: #084b8a; padding: 3px 9px; border-radius: 4px; }
+.meta { color: #666; font-size: 14px; }
+.metrics { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+.metrics div { flex: 1 1 190px; background: #f5f8fc; border: 1px solid #ddd; padding: 15px; border-radius: 6px; }
+.metrics strong { display: block; font-size: 26px; color: #0066cc; }
+.section-heading, .actions, .filters { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.filters { justify-content: flex-start; background: #f6f7f8; padding: 16px; border-radius: 6px; margin-bottom: 20px; }
+.form { max-width: 650px; display: grid; gap: 12px; }
+.form label, .filters label { display: block; font-weight: bold; }
+.form input, .form textarea, .filters input, .filters select { display: block; width: 100%; max-width: 400px; padding: 8px; border: 1px solid #aaa; border-radius: 4px; font: inherit; }
+.form textarea { min-height: 130px; }
+.form small { display: block; font-weight: normal; color: #666; }
+button, .button { display: inline-block; padding: 8px 13px; border: 0; border-radius: 4px; color: white; background: #0066cc; cursor: pointer; font: inherit; }
+button:hover, .button:hover { background: #004b97; color: white; text-decoration: none; }
+button.secondary, .button.secondary { background: #666; }
+button.danger { background: #a72c2c; }
+.notice, .error, .success { padding: 12px; margin: 16px 0; border-left: 4px solid #0066cc; background: #edf5ff; }
+.error { border-color: #b31b1b; background: #fff0ef; }
+.success { border-color: #288348; background: #ebf9ee; }
+.pagination { display: flex; justify-content: center; gap: 8px; margin: 25px 0; }
+.pagination a { padding: 5px 12px; border: 1px solid #aaa; border-radius: 4px; }
+.pagination a[aria-current] { background: #0066cc; color: #fff; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+.profile-card { margin-bottom: 20px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 10px; top: 10px; background: white; padding: 10px; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { main { margin: 10px; padding: 16px; } .grid { grid-template-columns: 1fr; } }
