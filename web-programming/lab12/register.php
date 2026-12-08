@@ -71,5 +71,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <p><label>Повтор пароля <input type="password" name="confirmation" required autocomplete="new-password"></label></p>
     <button type="submit">Создать учётную запись</button>
 </form>
+<p>Уже есть учётная запись? <a href="login.php">Войти</a></p>
 </body>
 </html>

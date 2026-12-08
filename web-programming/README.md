@@ -414,3 +414,27 @@ git push origin para
 ```
 
 **Сначала проверяй папку и ветку. Перед коммитом — содержимое изменений. Перед уходом — успешный push.**
+
+<?php
+$pdo = new PDO(
+    'mysql:host=MySQL-8.4;dbname=site;charset=utf8mb4',
+    'root',
+    '',
+    [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]
+);
+
+<?php
+$pdo = new PDO(
+    'mysql:host=localhost;dbname=site;charset=utf8mb4',
+    'root',
+    'root',
+    [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]
+);
