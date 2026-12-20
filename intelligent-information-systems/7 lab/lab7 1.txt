@@ -1,0 +1,591 @@
+Респондент.Район 	Респондент.Семья (количество чел.)	Респондент.Пол 	Интернет-провайдер	сколько лет клиент провайдера	кол-во часов в день	Сумма оплаты в месяц (в руб.)	Пользуюсь proxy провайдера	пользуюсь DNS-сервером провайдера	пользуюсь медиазоной	Пользуюсь e-mail, выданный провайдером	Пользуюсь хостингом, предоставленным провайдером	Пользуюсь разветлителем на несколько компьютеров	оценка критерия "стоимость" (0-4 балла)	оценка критерия "скорости связи" (0-4 балла)	оценка критерия "бесперебойность"	оценка критерия "Работа техподдержки"	оценка критерия "Важность новых предложений"	оценка критерия "Важность допуслуг"	Меняли тариф да/нет	Причина смены тарифа	Важность при выборе тарифа ежемесячной стоимости (да/нет)	Важность при выборе тарифа максимальной скорости соединения (да/нет)	Важность при выборе безлимитного тарифа	Важность при выборе тарифа стоимости за 1 МБ	Возможна смена провайдера 	Реклама 
+Северный	1	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	0	2	4	1	2	2	2	True	цена ниже	True	True	False	False	False	Интернет
+Русское поле	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	4	1	1	1	3	True		False	True	True	False	False	Интернет
+Свобода	3	м	Спарк	до 1 года	5-10 часов	300-500	False	False	0	0	0	1	3	3	2	2	2	2	True	дорого	True	False	False	True	True	Интернет
+Русское поле	4	м	РОСТЕЛЕКОМ	до года	5-10 часов	300-500	True	True	0	0	0	0	3	2	1	4	3	3	True	цена ниже	False	True	False	False	False	ТВ
+Северный	2	м	Спарк	более 3-х лет	1-4 часа	более 500	True	False	0	0	0	1	3	4	2	2	2	2	False		True	False	False	False	False	Интернет
+Русское поле	1	м	Спарк	до года	5-10 часов	300-500	True	True	1	0	0	1	4	4	4	4	3	3	True	лучше условия	True	True	False	False	True	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	3	3	4	False		True	False	False	False	False	ТВ
+Центр	2	ж	МТС	1-3 года	более 10 часов	более 500	True	False	0	0	0	0	3	4	3	3	3	3	False		True	True	False	False	False	ТВ
+Русское поле	3	ж	Спарк	более 3-х лет	до 1 часа	более 500	True	True	1	0	0	1	4	4	3	3	3	1	False		True	False	False	True	True	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	1	2	4	2	2	3	2	True	дешевле	True	True	False	False	False	другое
+Русское поле	2	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	1	2	3	2	3	2	3	False		False	False	False	True	False	Интернет
+Военный городок	3	м	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	3	4	3	2	3	3	False		True	False	False	True	False	ТВ
+Русское поле	4	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True					3	4	3	2			False						True	Интернет
+Русское поле	2	м	РОСТЕЛЕКОМ	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	3	3	2	2	2	2	True		True	True	True	False	False	ТВ
+Центр	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	1	4	3	3	2	3	3	False		True	False	False	True	True	другое
+Русское поле	1	м	МТС	более 3-х лет	более 10 часов	более 500	True	False	0	0	0	1	4	4	0	2	0	2	True		True	True	False	False	True	ТВ
+Новые дома	2	ж	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	3	4	2	2	3	3	True		False	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	3	3	2	4	2	2	True	дешевле	True	True	False	False	False	ТВ
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	1	0	0	3	4	3	3	3	3	False		True	True	True	False	False	Интернет
+Новые дома	2	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	0	4	3	3	3	3	3	True	дешевле	True	True	False	False	True	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	более 500	True	True	0	0	0	1	4	4	4	4	3	4	False		True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	более 10 часов	более 500	True	False	0	0	0	1	4	4	3	0	2	2	False		False	True	True	False	True	ТВ
+Центр	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	3	3	2	2	2	False		True	False	False	False	False	Интернет
+Русское поле	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	3	2	3	2	1	False		True	True	False	False	False	другое
+Русское поле	1	ж	Инфотекс	1-3 года	более 10 часов	300-500	True	True											False						True	другое
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	150-300	False	False	0	0	0	1	4	3	3	2	2	1	False		True	False	False	True	True	другое
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	4	3	3	2	2	1	True	дешевле	True	True	False	False	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	3	3	3	2	True	дешевле	True	True	False	True	True	ТВ
+Русское поле	2	ж	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	0	4	3	2	2	2	2	True	дешевле	True	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	1-4 часа	150-300	True	False	0	0	0	0	4	4	1	4	4	4	False		True	False	False	False	False	ТВ
+Русское поле	4	м	РОСТЕЛЕКОМ	1-3 года	5-10 часов	150-300	True	False	1	0	0	0	4	3	3	3	3	4	False		True	True	True	False	True	Интернет
+Северный	2	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	0	2	0	3	True	дешевле	False	True	False	False	False	Интернет
+Северный	1	м	Инфотекс	более 3-х лет	5-10 часов	более 500	True	True											True						True	Интернет
+Северный	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	2	1	3	4	True	дешевле	True	False	False	False	False	ТВ
+Северный	2	м	МТС	более 3-х лет	5-10 часов	300-500	True	True											True	дешевле					True	ТВ
+Русское поле	3	ж	Спарк	1-3 года	1-4 часа	более 500	True	False	1	0	0	1	3	4	2	3	3	4	True	дешевле	True	True	False	False	False	Интернет
+Русское поле	1	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	4	3	3	3	3	2	True	дешевле	False	True	False	False	True	другое
+Русское поле	2	ж	МТС	1-3 года	более 10 часов	более 500	True	True											True	дешевле					True	ТВ
+Русское поле	3	ж	Спарк	1-3 года	1-4 часа	более 500	True	True	0	0	0	1	3	3	2	3	3	3	True	дешевле	False	False	False	True	False	Интернет
+Северный	4	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	4	3	3	3	3	False		False	True	False	True	True	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	0	4	4	2	2	1	1	True	дешевле	True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	1	4	3	2	2	2	2	True	дешевле	True	True	False	True	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	3	4	3	3	2	3	True	дешевле	True	True	False	False	False	ТВ
+Северный	2	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	True	1	0	1	1	4	4	3	3	4	4	False		True	True	False	False	True	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	0	2	4	1	3	3	3	True	посекундная тарификация	True	False	False	True	False	Интернет
+Русское поле	3	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	150-300	True	True	0	0	0	0	4	4	3	3	2	1	True	дешевле	True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	более 10 часов	150-300	True	True											True	дешевле					False	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	150-300	True	False	1	0	0	0	4	4	3	4	3	2	False		True	True	False	False	False	Интернет
+Северный	1	ж	Спарк	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	1	4	4	3	3	2	3	True	дешевле	True	True	False	False	True	ТВ
+Северный	1	ж	МТС	более 3-х лет	1-4 часа	более 500	True	True											True	дешевле					True	другое
+Русское поле	2	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	0	3	4	2	3	1	3	True		True	False	True	False	True	Интернет
+Русское поле	3	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	3	4	3	4	3	3	True	выгоднее	True	False	True	False	False	другое
+Военный городок	1	м	Инфотекс	1-3 года	до 1 часа	300-500	True	True											True	выгоднее					False	ТВ
+Русское поле	2	ж	МТС	1-3 года	5-10 часов	300-500	True	False	0	1	0	1	3	4	3	3	4	3	True	экономнее	True	True	False	False	True	Интернет
+Русское поле	3	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	3	4	1	4	1	1	True	выгодная цена	False	True	False	True	True	ТВ
+Русское поле	4	ж	Спарк	более 3-х лет	до 1 часа	300-500	True	True											True	выгодная цена					True	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	1	0	0	0	3	4	3	3	3	3	True		False	True	False	False	True	Интернет
+Северный	1	м	Спарк	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	4	2	1	1	1	1	False		True	False	False	False	True	Интернет
+Русское поле	1	ж	Спарк	1-3 года	более 10 часов	150-300	True	True	0	0	0	1	4	4	3	3	2	2	True	выгоднее	True	True	False	False	False	ТВ
+Русское поле	2	ж	МТС	1-3 года	более 10 часов	150-300	True	True											True	выгоднее					False	ТВ
+Военный городок	3	ж	Спарк	1-3 года	1-4 часа	300-500	True	False	1	0	0	1	3	3	2	2	3	2	False		True	False	True	False	True	ТВ
+Русское поле	6	м	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	True	True	1	1	0	1	4	3	3	3	3	3	True	выголнее	True	True	False	False	True	ТВ
+Русское поле	5	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True											True	выгоднее					True	ТВ
+Русское поле	3	ж	Спарк	1-3 года	до 1 часа	150-300	True	False	0	0	0	1	4	4	1	2	1	3	True	выгоднее	True	False	False	True	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	5-10 часов	150-300	True	True											True	выгоднее					False	ТВ
+Русское поле	2	ж	МТС	1-3 года	до 1 часа	150-300	True	True	0	0	0	1	4	3	4	4	3	3	True		True	True	False	False	False	Интернет
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	4	4	3	3	3	3	True	выгоднее	False	True	False	True	True	другое
+Русское поле	1	м	МТС	более 3-х лет	1-4 часа	300-500	False	True	1	0	0	1	4	4	3	4	3	4	True	стомость	False	False	True	True	True	ТВ
+Русское поле	2	м	МТС	1-3 года	1-4 часа	300-500	True	False	0	0	0	1	4	4	2	3	2	1	False		False	True	False	True	True	другое
+Русское поле	3	м	МТС	1-3 года	1-4 часа	150-300	True	False	1	0	0	0	4	3	1	1	1	1	False		False	True	True	False	False	ТВ
+Русское поле	1	м	МТС	1-3 года	более 10 часов	300-500	True	True	1	0	0	1	4	4	3	3	3	3	True	удобнее	False	True	False	True	False	другое
+Северный	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	3	2	4	3	3	True		True	True	False	False	True	Интернет
+Русское поле	3	м	МТС	1-3 года	1-4 часа	более 500	True	False	1	0	0	1	4	3	2	2	3	3	False		True	True	False	False	False	Интернет
+Русское поле	4	ж	Инфотекс	1-3 года	1-4 часа	более 500	True	True											False						True	ТВ
+Русское поле	2	ж	Спарк	1-3 года	1-4 часа	более 500	True	True											False						True	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	0	4	4	1	2	2	2	False		True	True	False	False	False	ТВ
+Русское поле	1	м	МТС	до года	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	3	3	3	False		True	False	True	False	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	3	2	2	3	3	True	дешевле	True	True	False	False	True	ТВ
+Русское поле	3	м	Спарк	1-3 года	1-4 часа	более 500	True	True	0	0	0	0	3	4	2	3	2	2	True		True	True	False	False	False	ТВ
+Русское поле	6	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	2	3	3	3	2	2	True	удобнее	True	True	False	False	False	другое
+Русское поле	5	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	3	4	2	4	3	True	выгоднее	False	False	False	False	True	ТВ
+Северный	3	ж	Спарк	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	4	3	3	4	3	3	True	было дорого	False	True	False	True	True	Интернет
+Северный	4	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	2	1	True	выгоднее	True	False	True	False	True	Интернет
+Северный	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True											True	выгоднее					True	ТВ
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	150-300	True	True	0	0	0	0	2	3	2	2	3	3	False		True	True	False	False	False	Интернет
+Северный	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	4	2	2	3	2	True	дешевле	True	False	False	False	False	Интернет
+Русское поле	2	м	МТС	1-3 года	5-10 часов	300-500	True	False	0	0	0	0	4	4	1	2	2	1	True	дорого	False	False	False	True	False	Интернет
+Русское поле	3	ж	Спарк	более 3-х лет	5-10 часов	150-300	True	True											True	выгоднее					False	другое
+Русское поле	1	ж	Спарк	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	3	3	3	3	3	3	True		True	True	False	False	True	Интернет
+Русское поле	2	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	0	3	4	2	2	2	2	False		True	True	False	False	True	ТВ
+Русское поле	3	м	МТС	1-3 года	1-4 часа	150-300	True	False	1	0	0	1	4	3	1	1	1	3	True		True	False	True	False	False	ТВ
+Русское поле	4	м	Инфотекс	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	0	4	3	4	2	1	1	True	смена тарифа	False	False	False	False	True	ТВ
+Русское поле	2	м	МТС	более 3-х лет	5-10 часов	150-300	True	True	0	0	0	1	4	4	31	2	2	4	True	дорого	True	True	False	False	True	ТВ
+Русское поле	1	м	Спарк	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	0	4	3	2	2	2	2	False		False	False	True	True	True	Интернет
+Русское поле	1	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	1	3	2	2	True	выгоднее	True	False	False	False	True	Интернет
+Русское поле	2	м	МТС	до 1 года	более 10 часов	более 500	True	True											True	выгоднее					True	ТВ
+Северный	3	м	МТС	до 1 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	2	2	4	2	True	выгоднее	False	False	True	True	False	ТВ
+Русское поле	6	м	Спарк	более 3-х лет	более 10 часов	300-500	True	False	0	0	0	1	4	4	3	3	2	1	True	стоимость	True	True	False	False	True	ТВ
+Северный	5	ж	Спарк	1-3 года	1-4 часа	300-500	True	True	0	0	0	0	4	4	2	2	2	2	False		False	True	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	3	4	2	3	2	2	False		True	True	False	False	True	другое
+Северный	4	ж	МТС	1-3 года	5-10 часов	300-500	True	False	0	0	0	1	4	4	3	3	3	3	True	стоимость ниже	True	True	False	False	True	другое
+Русское поле	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	3	2	1	3	2	True	выгоднее	False	False	True	True	True	ТВ
+Русское поле	1	м	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	0	4	4	1	1	1	3	False		True	False	False	False	False	ТВ
+Русское поле	1	м	Спарк	до 1 года	1-4 часа	более 500	True	False	1	0	0	1	4	3	2	1	2	2	False		False	True	False	False	False	ТВ
+Русское поле	2	м	МТС	до 1 года	более 10 часов	более 500	True	False	1	0	0	1	4	4	2	2	3	2	True	дорого	False	False	False	False	True	другое
+Центр	3	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	4	2	3	4	2	False		True	False	False	True	False	другое
+Русское поле	1	ж	Спарк	1-3 года	1-4 часа	150-300	False	True	0	0	0	1	4	3	1	1	1	1	True	дешевле	True	False	False	True	False	Интернет
+Русское поле	1	м	Спарк	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	0	3	4	3	3	3	3	False		True	False	False	False	True	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	более 500	True	True	1	0	0	1	3	4	2	4	4	4	True	дешевле	True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	3	2	1	1	False		False	False	False	True	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	4	4	2	3	2	1	True	дешевле	True	True	False	False	True	Интернет
+Русское поле	1	ж	Спарк	1-3 года	1-4 часа	150-300	True	True	0	0	0	0	4	4	3	3	2	2	True		True	False	False	False	True	ТВ
+Новые дома	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	3	2	1	3	3	True	дорогой	True	True	False	False	True	Интернет
+Русское поле	2	м	МТС	1-3 года	1-4 часа	150-300	True	True	0	0	0	0	4	3	2	2	3	2	True	стоимость SMS	True	True	False	False	False	другое
+Русское поле	3	м	МТС	1-3 года	1-4 часа	300-500	True	False	1	0	0	1	3	4	3	4	2	2	True	дешевле	False	True	True	False	True	Интернет
+Русское поле	3	м	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	3	3	2	3	False		True	True	False	False	True	ТВ
+Русское поле	4	ж	Инфотекс	1-3 года	1-4 часа	более 500	True	True	1	0	0	1	4	4	1	2	2	3	True	дешевле	True	False	True	False	True	ТВ
+Русское поле	2	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	1	0	0	4	4	1	2	2	3	True	дешевле SMS	True	True	False	False	False	ТВ
+Русское поле	1	ж	Спарк	до 1 года	1-4 часа	300-500	True	True	0	0	0	1	4	4	2	3	2	2	True	стоимость	True	True	False	False	True	другое
+Центр	1	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	0	4	3	2	3	3	3	True	смена номера	True	True	False	False	True	Интернет
+Русское поле	2	м	Спарк	до 1 года	5-10 часов	300-500	True	True	0	0	0	0	4	3	1	1	1	1	False		True	False	False	True	False	другое
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						True	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	300-500	False	False	0	1	0	1	4	4	4	4	4	4	False		False	False	True	True	False	ТВ
+Русское поле	2	м	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	3	3	2	3	3	3	True	высокие цены	True	False	False	False	True	Интернет
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	более 500	True	False	1	0	0	1	4	4	3	3	4	4	True	более удобный	False	True	True	False	True	ТВ
+Русское поле	4	м	МТС	более 3-х лет	5-10 часов	более 500	True	False											True	более удобный					True	Интернет
+Центр	2	ж	Спарк	до 1 года	1-4 часа	150-300	True	True	0	0	0	1	4	4	4	4	4	4	True	стал не выгодным	True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	150-300	True	True	1	0	0	1	4	3	1	4	4	4	False		False	False	False	False	False	ТВ
+Северный	1	м	Инфотекс	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	4	4	4	4	False		True	True	False	False	False	ТВ
+Северный	2	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	более 500	True	True	0	0	0	0	4	4	4	4	4	4	False		True	True	False	False	True	Интернет
+Русское поле	3	м	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	4	4	4	4	4	4	False		True	False	False	True	False	Интернет
+Русское поле	6	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	0	3	4	3	2	2	3	True	более выгодное предложение	True	True	False	False	True	Интернет
+Русское поле	5	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True											True	более удобный					True	ТВ
+Русское поле	3	ж	МТС	до 1 года	5-10 часов	300-500	True	False	1	0	0	1	4	4	2	4	3	2	False		True	True	False	False	False	ТВ
+Русское поле	4	м	Инфотекс	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	0	4	3	1	2	3	2	True	мало пользуюсь	True	False	False	True	True	ТВ
+Русское поле	2	м	МТС	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	1	1	2	3	True	был дорогой тариф	True	True	False	False	True	ТВ
+Центр	1	м	МТС	более 3-х лет	1-4 часа	150-300	True	False	0	0	0	0	4	4	2	4	3	2	False		True	False	False	True	False	другое
+Русское поле	1	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	3	4	3	3	3	3	False		True	True	False	False	False	Интернет
+Русское поле	2	м	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	1	0	0	0	4	4	2	3	2	2	False		True	False	True	False	True	ТВ
+Русское поле	3	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	3	2	3	3	True		True	False	False	False	True	ТВ
+Русское поле	1	м	Спарк	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	3	4	1	1	1	2	False		False	False	False	True	False	другое
+Русское поле	1	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	2	2	False		True	True	False	False	False	Интернет
+Русское поле	3	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	1	3	4	2	2	2	2	False		True	True	False	False	False	другое
+Русское поле	4	м	МТС	более 3-х лет	5-10 часов	более 500	True	True											False						False	ТВ
+Северный	2	ж	МТС	до 1 года	более 10 часов	300-500	True	True	0	0	0	1	3	3	3	3	3	3	False		True	True	False	False	False	Интернет
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	4	4	1	1	1	1	False		True	True	False	False	False	другое
+Русское поле	1	ж	Инфотекс	1-3 года	более 10 часов	более 500	True	True											False						False	ТВ
+Русское поле	2	ж	МТС	до 1 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	1	1	1	1	False		True	True	False	False	False	другое
+Русское поле	3	м	МТС	более 3-х лет	1-4 часа	150-300	True	False	0	0	0	0	4	4	1	3	3	3	False		True	True	False	False	False	другое
+Русское поле	3	м	Инфотекс	1-3 года	1-4 часа	более 500	True	True	0	0	0	0	3	3	2	3	2	3	True	не выгодно было	True	True	False	False	False	другое
+Русское поле	4	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	3	3	2	True	дешевле	True	False	False	False	False	Интернет
+Северный	2	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	3	3	1	1	2	3	True	не выгодно было	True	True	False	False	True	Интернет
+Северный	1	ж	МТС	1-3 года	5-10 часов	300-500	False	True	0	0	1	0	4	4	2	2	2	2	False		False	False	False	True	True	Интернет
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	2	4	2	3	4	2	True	цена ниже	False	True	True	False	True	Интернет
+Русское поле	2	м	Спарк	более 3-х лет	5-10 часов	300-500	True	True											True	цена ниже					True	Интернет
+Русское поле	3	ж	МТС	до 1 года	5-10 часов	300-500	True	True											True	цена ниже					True	Интернет
+Русское поле	1	ж	МТС	до 1 года	1-4 часа	150-300	True	True	0	0	0	0	3	3	2	4	2	4	False		True	True	False	False	True	ТВ
+Русское поле	2	м	Спарк	более 3-х лет	1-4 часа	150-300	True	True											False						True	ТВ
+Русское поле	3	м	Инфотекс	до 1 года	1-4 часа	300-500	True	False	0	0	0	0	3	4	2	3	2	2	False		True	True	False	False	False	другое
+Русское поле	4	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	1	4	4	2	4	4	4	False		True	True	False	False	True	ТВ
+Северный	2	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	0	4	3	3	2	2	2	False		True	False	False	False	True	другое
+Северный	1	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	4	3	3	2	4	3	True	качество связи	True	True	False	False	False	ТВ
+Русское поле	1	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	0	0	0	0	4	4	3	4	2	2	True		True	True	False	False	True	другое
+Русское поле	2	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	300-500	True	True	0	0	0	1	4	4	3	3	2	1	False	1	False	False	False	True	True	другое
+Русское поле	3	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	4	4	1	1	True	был дорогой тариф	True	True	False	False	False	другое
+Северный	6	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	1	1	1	1	1	False		False	False	False	True	False	ТВ
+Русское поле	5	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	2	1	2	2	False		True	True	False	False	True	другое
+Русское поле	3	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	3	4	4	4	4	4	False		True	True	False	False	False	ТВ
+Русское поле	4	ж	Спарк	до 1 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	4	4	4	4	False		True	True	False	False	False	другое
+Центр	2	м	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	3	4	2	2	True	было дорого	True	True	False	False	True	ТВ
+Русское поле	1	ж	Спарк	до 1 года	5-10 часов	150-300	True	False	1	0	0	1	4	4	4	4	4	4	True		True	True	False	False	False	другое
+Русское поле	1	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	4	3	3	2	4	3	True	более выгодное предложение	True	True	False	False	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	0	4	4	4	4	4	4	False		False	False	False	True	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	4	4	4	4	4	False		True	True	False	False	False	Интернет
+Новые дома	1	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	2	3	2	2	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True											False						False	Интернет
+Русское поле	3	ж	МТС	до 1 года	более 10 часов	150-300	True	True	0	0	0	0	3	3	3	2	2	2	False		True	True	False	False	False	Интернет
+Русское поле	4	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	4	4	2	3	1	1	True		True	False	True	False	False	другое
+Русское поле	2	ж	Спарк	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	3	4	3	3	3	3	False		True	False	True	False	False	Интернет
+Северный	1	м	Инфотекс	более 3-х лет	до 1 часа	более 500	True	True	1	0	0	1	4	4	3	3	4	4	True	более подходящий	True	True	False	False	True	ТВ
+Северный	1	ж	МТС	более 3-х лет	до 1 часа	более 500	True	True											True	более подходящий					True	Интернет
+Русское поле	2	ж	Инфотекс	до 1 года	1-4 часа	более 500	True	True	0	0	0	1	4	4	2	3	2	2	False		True	True	False	False	False	другое
+Русское поле	3	м	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	3	4	3	2	2	2	False		True	True	False	False	False	ТВ
+Русское поле	3	ж	Инфотекс	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	1	4	1	1	True	дорого	True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	3	4	3	3	3	4	False		True	True	False	False	False	другое
+Северный	2	ж	МТС	более 3-х лет	5-10 часов	300-500	False	True	0	0	0	1	4	4	2	3	3	1	True	более выгодное предложение	True	True	False	False	True	ТВ
+Северный	1	м	Спарк	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	2	4	4	4	True	дорого	True	True	False	False	True	ТВ
+Русское поле	1	м	Инфотекс	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	2	3	2	2	True	дешевый роуминг	True	False	False	False	False	ТВ
+Русское поле	2	ж	Спарк	более 3-х лет	до 1 часа	более 500	True	True											True	дешевый роуминг					False	Интернет
+Русское поле	3	ж	Инфотекс	до 1 года	5-10 часов	150-300	True	True	1	0	0	1	3	4	1	1	1	1	False		True	True	False	False	False	ТВ
+Русское поле	1	м	РОСТЕЛЕКОМ	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	2	4	4	4	False		True	True	False	False	False	ТВ
+Северный	2	м	МТС	до 1 года	до 1 часа	более 500	True	False	0	0	0	0	4	4	3	4	3	3	False		True	True	False	False	True	Интернет
+Северный	3	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	3	3	3	3	False		True	True	False	False	True	Интернет
+Северный	4	ж	Спарк	более 3-х лет	более 10 часов	более 500	False	True	0	1	0	1	4	4	4	4	4	4	False		True	False	True	False	True	ТВ
+ул.Дзержинского	2	м	Инфотекс	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	1	3	3	2	3	3	3	True		True	False	True	False	False	ТВ
+Русское поле	1	м	МТС	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	3	3	3	2	False		True	True	False	False	False	ТВ
+Русское поле	1	м	МТС	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	2	3	2	True	низкие цены	True	True	False	False	False	ТВ
+Русское поле	2	м	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	4	4	2	2	3	2	True	более дешевый	False	True	False	True	False	другое
+Русское поле	3	м	МТС	более 3-х лет	5-10 часов	150-300	False	False	0	0	0	1	4	4	2	2	2	2	True	был дорогой тариф	False	False	False	True	False	Интернет
+Русское поле	6	м	МТС	более 3-х лет	более 10 часов	более 500	False	True	0	0	0	1	4	3	3	3	3	3	True	более выгодное предложение	True	False	True	False	False	другое
+Русское поле	5	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	4	4	2	3	2	2	True	более выгодное предложение	False	False	True	True	True	ТВ
+Русское поле	3	м	Инфотекс	более 3-х лет	1-4 часа	300-500	False	True	0	0	0	1	3	3	2	1	1	1	True	дешевле	False	False	False	True	False	ТВ
+Русское поле	4	м	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	4	4	4	4	4	4	False		True	True	False	False	False	Интернет
+Русское поле	2	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	1	1	4	4	2	2	3	4	True	более дешевый	True	True	False	False	False	Интернет
+ул.Дзержинского	1	м	Спарк	более 3-х лет	до 1 часа	более 500	True	True											True	более дешевый					False	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	более 500	True	True											True	более дешевый					False	Интернет
+Русское поле	2	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	0	4	4	3	4	3	3	True	дорого	True	True	False	False	False	ТВ
+Русское поле	3	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	3	4	3	3	3	4	True	более выгодное предложение	True	True	False	False	False	ТВ
+Русское поле	1	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	более 500	True	True	1	0	0	1	4	4	4	4	4	4	True	более выгодное предложение	True	False	False	True	False	ТВ
+Русское поле	1	м	МТС	более 3-х лет	1-4 часа	более 500	True	False	0	0	0	1	4	4	2	2	2	2	False		True	True	False	False	True	другое
+Русское поле	3	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	4	4	3	4	4	4	True	более выгодное предложение	True	True	False	False	False	другое
+Русское поле	4	м	Спарк	более 3-х лет	1-4 часа	300-500	False	False	0	0	0	0	4	3	3	2	3	3	True	проводной сделал	True	False	True	False	False	ТВ
+Русское поле	2	м	Спарк	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	3	44	3	3	4	True	более выгодное предложение	True	False	False	True	False	другое
+Северный	1	ж	Спарк	1-3 года	1-4 часа	более 500	True	True	1	0	0	1	3	4	2	2	2	2	True	более выгодное предложение	True	True	False	False	False	Интернет
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	150-300	True	False	1	0	0	1	3	4	2	3	2	4	False		True	True	False	False	True	Интернет
+Русское поле	2	м	МТС	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	0	4	4	3	4	4	4	False		True	True	False	False	False	другое
+Русское поле	3	ж	Спарк	1-3 года	более 10 часов	300-500	True	True	0	0	0	1	3	4	4	2	4	4	False		True	False	False	True	True	Интернет
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	3	1	2	1	1	False		True	True	False	False	False	Интернет
+Русское поле	4	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	1	1	3	4	2	3	4	4	True	переехал	False	False	False	False	False	Интернет
+Русское поле	2	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	False	0	0	0	1	3	4	3	3	4	4	True		True	True	False	False	True	Интернет
+Северный	1	ж	МТС	более 3-х лет	5-10 часов	150-300	False	False	1	0	0	1	4	4	3	3	3	2	True	дешевле	True	False	True	False	False	ТВ
+Северный	1	м	Инфотекс	более 3-х лет	5-10 часов	150-300	False	False											True	дешевле					False	другое
+Русское поле	2	м	МТС	1-3 года	5-10 часов	более 500	True	False	0	0	0	0	3	3	3	3	3	3	False		True	True	False	False	False	ТВ
+Русское поле	3	м	МТС	более 3-х лет	5-10 часов	300-500	True	False	0	1	0	1	4	4	2	2	3	3	False		False	False	False	True	False	другое
+Русское поле	1	м	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	False	True	0	0	0	0	3	4	3	4	4	4	True	более выгодное предложение	True	False	False	True	True	ТВ
+Русское поле	2	м	Инфотекс	до 1 года	1-4 часа	300-500	False	False	0	0	0	0	4	4	1	1	1	1	False		True	False	False	False	False	ТВ
+Русское поле	3	м	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	3	3	2	3	3	3	True	возможность подключения новых услуг	False	False	False	True	False	ТВ
+Русское поле	4	ж	Спарк	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	3	4	3	2	3	4	False		False	True	False	True	True	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	2	2	2	3	False		True	True	False	False	False	Интернет
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	2	1	1	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						False	Интернет
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	True	True	1	0	0	1	3	4	3	3	4	3	False		False	True	False	True	True	Интернет
+Северный	3	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	4	2	2	2	2	True	более дешевый	True	False	False	True	True	Интернет
+Русское поле	6	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	False	1	0	0	0	4	3	3	3	3	2	True	дешевле	True	True	False	False	True	ТВ
+Русское поле	5	ж	МТС	1-3 года	более 10 часов	300-500	True	False											True	дешевле					True	Интернет
+Русское поле	3	ж	Инфотекс	1-3 года	1-4 часа	150-300	False	True	0	0	0	1	3	4	3	4	4	4	True	более выгодное предложение	True	False	False	True	False	ТВ
+Русское поле	4	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	4	3	3	4	True	появился более дешевый	True	True	False	False	False	Интернет
+Центр	2	ж	Инфотекс	1-3 года	5-10 часов	300-500	True	False	0	0	0	1	4	3	2	2	2	2	True	более выгодное предложение	True	True	False	False	True	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	до 1 часа	300-500	True	False											True	более выгодное предложение					True	ТВ
+Северный	1	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	4	3	3	3	3	4	False		True	False	False	False	False	Интернет
+Северный	2	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	1	4	3	2	3	4	3	True	более выгодное предложение	False	True	False	False	False	другое
+Русское поле	3	ж	Спарк	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	4	4	4	4	False		True	True	False	False	False	ТВ
+Русское поле	1	м	Спарк	1-3 года	более 10 часов	более 500	True	True	0	0	0	1	4	4	2	3	3	1	True	более выгодное предложение	False	False	False	True	True	ТВ
+Западный	1	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	0	3	4	2	3	2	3	False		True	True	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	4	2	1	1	2	False		True	False	False	True	False	ТВ
+Русское поле	4	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	4	3	3	True		True	False	False	True	True	Интернет
+Западный	2	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	1	0	0	1	4	4	3	3	2	2	True	устарел	True	True	False	False	True	ТВ
+Русское поле	1	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True											True	устарел					True	ТВ
+Северный	1	ж	МТС	1-3 года	5-10 часов	300-500	True	False	1	0	0	0	4	4	3	3	3	3	True	более выгодные условия	True	True	False	False	False	другое
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	3	4	2	3	3	2	True		True	False	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	3	2	2	2	True	дорого стало	True	True	True	True	True	другое
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	4	4	0	0	0	0	False		True	True	False	False	True	другое
+Русское поле	4	м	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	2	3	1	1	True	появился более дешевый	False	True	True	False	False	ТВ
+Северный	2	ж	Инфотекс	1-3 года	5-10 часов	300-500	True	False	0	0	0	1	4	4	3	3	2	2	True	предыдущий был слишком дорогой	False	True	True	False	False	Интернет
+Центр	1	ж	МТС	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	1	3	4	0	0	0	0	True	более удобный	True	False	False	True	True	ТВ
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	2	4	2	2	False		True	True	False	False	True	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	3	4	3	2	False		True	True	False	False	True	другое
+Северный	3	ж	МТС	более 3-х лет	5-10 часов	150-300	True	True	0	0	0	0	4	4	2	2	3	1	True		True	True	False	False	True	Интернет
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	150-300	True	True	1	0	0	1	4	4	3	3	4	3	True	надоел	True	True	True	False	False	ТВ
+Русское поле	2	ж	Спарк	более 3-х лет	5-10 часов	150-300	True	True											True	надоел					False	Интернет
+Северный	3	ж	Инфотекс	1-3 года	более 10 часов	300-500	True	False	1	0	0	1	3	2	2	4	3	3	True	более дешевые услуги	True	True	True	False	False	ТВ
+Северный	4	ж	МТС	1-3 года	более 10 часов	300-500	True	False											True	более дешевые услуги					False	другое
+Русское поле	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	3	2	2	True	более экономичный	True	True	False	False	False	ТВ
+ул.Дзержинского	1	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	3	2	3	2	True	поездка в другой город	True	False	False	True	True	другое
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	False	1	0	0	1	3	3	2	2	2	3	True	высокая стоимость	True	True	True	False	False	ТВ
+Северный	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	3	2	False		True	True	False	False	True	другое
+Новые дома	3	ж	МТС	до 1 года	более 10 часов	150-300	True	True	0	0	0	0	4	3	3	3	3	3	True	нашла более выгодный	True	True	False	False	False	ТВ
+Русское поле	6	ж	Спарк	более 3-х лет	5-10 часов	150-300	True	False	0	0	0	1	4	4	2	2	2	2	False		True	False	False	False	True	ТВ
+Русское поле	5	ж	Инфотекс	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	3	3	3	3	True	дорогие разговоры	True	False	False	True	True	ТВ
+Русское поле	3	ж	Спарк	1-3 года	более 10 часов	300-500	True	False	0	0	0	0	4	4	0	0	0	0	True	было дорого	True	True	False	False	True	ТВ
+Северный	4	ж	Спарк	1-3 года	5-10 часов	150-300	True	True	1	0	0	1	4	4	3	2	3	3	True	блокировка sim-карты	True	True	False	False	False	Интернет
+Русское поле	2	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	4	4	2	3	2	3	False		True	True	True	True	False	другое
+Русское поле	1	ж	Инфотекс	1-3 года	1-4 часа	более 500	False	True	1	0	0	1	4	3	1	4	4	4	True	цена	False	False	True	False	True	Интернет
+Русское поле	1	ж	Спарк	1-3 года	более 10 часов	300-500	True	True	1	0	0	1	4	4	3	3	1	2	False	сам поменялся автоматически	False	False	False	False	False	ТВ
+ул.Дзержинского	2	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True											False						False	ТВ
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	4	4	4	3	3	3	True		True	False	False	True	True	ТВ
+Русское поле	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	False	0	0	0	0	4	4	3	3	3	3	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	Спарк	менее недели	5-10 часов	более 500	True	False	1	0	0	1	3	4	2	2	3	4	False		True	True	True	False	True	Интернет
+Русское поле	3	ж	МТС	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	0	4	4	3	3	3	3	True		True	False	False	True	True	Интернет
+ул.Дзержинского	4	ж	Спарк	более 3-х лет	1-4 часа	более 500	True	True											True						True	ТВ
+Русское поле	2	ж	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	3	4	2	2	2	3	True	не помню	True	True	False	False	True	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	1	0	1	1	4	3	2	4	4	3	True	не устроил предыдущий	False	True	False	False	True	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	1	4	3	4	3	0	3	False		True	True	False	False	False	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	150-300	True	True	0	0	0	0	3	4	2	2	2	2	False		True	False	False	False	True	Интернет
+Русское поле	3	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	4	4	1	1	1	1	True	более выгодный	True	False	False	False	False	ТВ
+Военный городок	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	3	4	3	3	4	2	False		True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	1-3 года	более 10 часов	300-500	True	True	1	0	0	1	4	4	3	2	2	2	False		True	True	False	False	False	ТВ
+Русское поле	2	м	Спарк	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	1	4	4	2	3	2	2	False		True	False	False	False	True	ТВ
+Северный	1	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	1	2	3	2	2	2	2	False		True	False	False	False	False	ТВ
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	2	3	2	0	False		True	False	False	False	False	ТВ
+Русское поле	2	ж	Спарк	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	3	4	3	4	2	False		True	True	False	False	True	ТВ
+Военный городок	3	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	3	3	3	3	3	3	False		True	False	True	False	True	другое
+Русское поле	1	ж	Спарк	5 лет	1-4 часа	300-500	True	True	1	0	0	1	3	3	2	3	2	3	True	стоимость разговоров	True	True	True	False	False	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	False	True	0	0	0	0	4	3	2	3	3	2	True	условия перестали быть выгодными	True	False	False	True	False	Интернет
+Западный	3	м	Спарк	1-3 года	5-10 часов	300-500	False	True	0	0	0	0	3	4	2	2	2	2	False		True	False	False	False	True	Интернет
+Западный	4	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	3	4	3	2	2	True	привлекательность нового тарифа	True	True	False	False	False	Интернет
+Западный	2	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True											True	привлекательность нового тарифа					False	Интернет
+Западный	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	True											True	привлекательность нового тарифа					False	ТВ
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	300-500	True	True											True	привлекательность нового тарифа					False	Интернет
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	True	True	0	1	0	1	4	4	3	3	3	4	False		True	True	False	True	True	ТВ
+Русское поле	3	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	True											False						True	ТВ
+Русское поле	6	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	1	0	0	0	4	4	4	4	4	3	False		False	True	False	False	True	другое
+Северный	5	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	3	3	3	False		False	True	True	False	True	ТВ
+Русское поле	3	м	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	4	3	2	2	2	3	False		False	False	False	False	True	ТВ
+Русское поле	4	ж	Спарк	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	4	2	2	1	2	False		True	True	False	False	True	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	False	0	0	0	1	4	3	2	2	1	1	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	более 10 часов	более 500	True	False	1	0	0	1	4	4	2	2	3	3	True	не устраивала цена	True	True	True	False	True	ТВ
+Русское поле	1	ж	Инфотекс	более 3-х лет	1-4 часа	150-300	True	False	1	0	0	0	4	4	3	3	4	3	True	новый безлимитный	True	True	False	False	False	ТВ
+Северный	2	ж	Спарк	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	3	4	1	2	1	1	True	новый безлимитный	True	False	True	False	True	Интернет
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	4	2	2	1	0	False		True	True	False	False	True	ТВ
+Русское поле	1	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	True	True	1	0	0	1	4	4	4	4	3	2	True	на более выгодный	False	True	True	False	True	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	0	3	4	3	2	4	4	True	более выгодная стоимость	True	False	False	False	False	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	3	4	4	2	2	False		True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	1	4	4	3	3	2	3	False		True	True	False	False	True	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	1	4	3	2	2	1	1	False		False	False	False	False	True	ТВ
+Русское поле	1	м	РОСТЕЛЕКОМ	более 5 лет	5-10 часов	300-500	True	True	0	0	0	0	3	4	3	3	3	3	False		False	True	False	False	False	ТВ
+Свобода	1	м	МТС	1-3 года	5-10 часов	300-500	True	True	1	0	0	0	4	3	3	4	3	3	True	Дешевле	True	True	False	False	True	ТВ
+Русское поле	2	ж	Спарк	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	1	3	3	3	False		True	False	False	False	False	Интернет
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	3	2	3	True	новый тариф был мне наиболее выгоден	True	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	более  7 лет	5-10 часов	300-500	True	True											True	новый тариф был мне наиболее выгоден					True	другое
+Северный	4	ж	МТС	1-3 года	1-4 часа	300-500	True	True	0	1	0	0	4	2	3	4	3	3	True	стоимость   	False	True	True	False	True	ТВ
+Русское поле	2	ж	Спарк	до 1 года	1-4 часа	150-300	True	True	0	0	0	0	4	4	1	2	2	2	False		True	False	False	True	True	Интернет
+Русское поле	1	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	300-500	True	True	1	0	0	1	4	3	4	3	2	2	True	повышение цены	True	True	False	False	False	другое
+Центр	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True											True	повышение цены					False	Интернет
+Русское поле	2	ж	МТС	до 1 года	5-10 часов	300-500	True	False	0	0	0	0	4	4	3	3	3	2	True	сменила на более выгодный по стоимостному критерию	False	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	0	4	4	2	3	3	2	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	1	4	3	3	0	3	2	True	стала высокая стоимость 1 минуты разговора	True	False	False	True	True	другое
+Русское поле	2	м	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	1	4	4	0	0	0	0	False		True	True	False	False	True	ТВ
+Русское поле	3	м	МТС	6 лет	1-4 часа	150-300	True	True	0	0	0	1	4	3	1	3	1	3	False		False	False	False	True	True	другое
+Русское поле	4	м	МТС	до 1 года	5-10 часов	более 500	True	True	1	0	0	1	4	3	3	3	3	4	True	более выгодный	True	True	True	True	False	другое
+Русское поле	2	ж	Спарк	более 3-х лет	5-10 часов	300-500	False	False	0	0	0	0	4	4	2	3	3	0	True	выгоднее	False	False	False	False	False	Интернет
+Западный	1	м	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	0	4	3	2	2	2	2	True	акция	True	True	False	False	True	Интернет
+Русское поле	1	м	МТС	более 3-х лет	более 10 часов	более 500	True	True											True	акция					True	ТВ
+Русское поле	2	м	Инфотекс	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	4	3	4	2	2	True	устарел	False	False	False	False	False	Интернет
+ул.Дзержинского	3	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	4	2	2	1	2	True	новый быстрее	False	True	False	True	True	ТВ
+Русское поле	6	ж	МТС	1-3 года	более 10 часов	150-300	True	True	0	0	0	1	4	3	2	1	2	2	True		False	True	False	False	True	ТВ
+Северный	5	м	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	3	3	2	2	3	2	False		True	False	False	False	True	ТВ
+Русское поле	3	м	МТС	до 1 года	более 10 часов	более 500	True	False	0	0	0	1	2	4	2	3	3	2	False		True	True	False	False	False	Интернет
+Северный	4	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	300-500	True	True	1	0	0	1	4	3	3	2	3	2	True	более выгодные условия нового тарифа	True	False	False	True	False	Интернет
+Северный	2	м	МТС	более 3-х лет	более 10 часов	300-500	True	True											True	более выгодные условия нового тарифа					False	Интернет
+Русское поле	1	м	Инфотекс	1-3 года	более 10 часов	более 500	True	False	0	0	0	0	4	4	3	4	2	3	False		True	False	False	True	True	ТВ
+Свобода	1	ж	Спарк	более 3-х лет	более 10 часов	более 500	True	False											False						True	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	150-300	True	False	1	0	0	1	3	3	2	3	4	3	False		True	False	True	False	True	другое
+Русское поле	3	м	РОСТЕЛЕКОМ	1-3 года	5-10 часов	150-300	False	False	0	0	0	0	4	4	3	4	3	2	False		True	False	False	True	False	ТВ
+Русское поле	1	м	Спарк	1-3 года	более 10 часов	300-500	True	True	1	1	1	1	4	4	3	3	3	4	False		True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	1	0	1	4	4	3	3	4	3	True	более выгодный тарифный план	True	True	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	3	3	2	2	2	3	True	стоимость	True	True	False	False	True	Интернет
+Военный городок	4	м	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	2	3	3	2	True	более выгодный тарифный план	True	True	False	False	False	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	0	4	3	3	True	драйв	True	True	False	False	True	ТВ
+Русское поле	1	м	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	4	4	3	3	3	4	False		False	True	False	False	False	другое
+Русское поле	1	м	МТС	более 3-х лет	5-10 часов	более 500	False	True	0	0	0	0	4	4	4	0	4	2	True	более выгодный тарифный план	True	False	True	False	False	ТВ
+Русское поле	2	ж	МТС	1-3 года	1-4 часа	более 500	True	True	0	0	0	1	4	4	4	4	4	4	False		True	False	False	False	False	Интернет
+Русское поле	3	м	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	False	1	0	1	1	4	4	3	4	3	3	True	стоимость услуг	True	True	False	False	True	Интернет
+Русское поле	3	м	Инфотекс	более 3-х лет	5-10 часов	300-500	True	False											True	стоимость услуг					True	ТВ
+Русское поле	4	ж	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	0	4	4	3	2	2	2	False		True	True	True	False	False	другое
+Северный	2	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	0	4	4	2	3	3	3	False		True	True	True	False	False	ТВ
+Русское поле	1	ж	Спарк	1-3 года	1-4 часа	более 500	True	True	0	0	0	0	3	3	1	0	1	1	True		False	True	False	False	False	ТВ
+Русское поле	1	м	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	0	4	4	4	4	4	3	False		True	True	True	False	True	другое
+Русское поле	2	ж	МТС	до 1 года	1-4 часа	300-500	True	True	0	0	0	1	4	3	2	2	2	2	False		True	False	False	False	True	ТВ
+Северный	3	м	Инфотекс	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	3	4	3	3	3	2	True	стоимость услуг	False	False	False	True	True	Интернет
+Русское поле	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	4	4	4	4	3	3	True	более низкая стоимость	True	True	False	False	True	ТВ
+Русское поле	2	м	МТС	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	0	4	4	2	2	1	2	False		False	True	False	False	False	ТВ
+Русское поле	3	м	МТС	1-3 года	1-4 часа	300-500	True	True	1	0	0	0	4	3	2	2	3	2	True		True	True	True	False	True	другое
+Русское поле	4	ж	Спарк	до 1 года	5-10 часов	более 500	True	True	1	0	0	1	4	4	2	3	2	3	True	более дешевый	False	False	False	False	True	другое
+Северный	2	ж	МТС	7 лет	1-4 часа	более 500	True	True	0	0	0	0	3	3	2	0	2	2	True	по совету друга	False	True	True	False	False	ТВ
+Северный	1	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	3	4	3	3	3	3	False		True	True	False	False	False	другое
+Северный	1	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	4	4	2	3	3	4	False		False	True	False	True	True	ТВ
+Западный	2	ж	МТС	до 1 года	1-4 часа	300-500	False	False	0	0	0	0	3	3	2	2	2	2	False		True	False	False	False	False	Интернет
+Северный	3	м	Инфотекс	1-3 года	5-10 часов	150-300	True	False	0	0	0	0	4	4	4	3	4	3	True	более выгодный тарифный план	True	True	False	False	False	ТВ
+Русское поле	6	ж	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	0	0	3	2	3	3	3	False		False	True	True	False	True	ТВ
+Западный	5	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	4	3	2	True	более выгодный тарифный план	True	True	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	1-4 часа	более 500	True	False	1	0	0	0	4	4	2	2	2	3	True	по совету друзей	True	True	False	False	True	другое
+Западный	4	ж	МТС	1-3 года	1-4 часа	300-500	True	False	0	0	0	0	4	4	4	3	3	2	True	появление нового, более выгодного тарифа	True	True	False	False	False	Интернет
+Русское поле	2	ж	МТС	1-3 года	более 10 часов	300-500	True	False	0	0	0	1	4	4	4	3	3	3	True	тариф дешевле	True	False	False	False	False	Интернет
+Западный	1	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	3	3	2	2	2	3	False		True	True	False	False	False	другое
+Русское поле	1	ж	Инфотекс	до 1 года	5-10 часов	300-500	True	True	1	0	0	0	3	3	3	2	2	1	True	высокая стоимость была	False	False	False	True	False	другое
+Русское поле	2	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	3	3	3	3	2	2	True	высокая стоимость была	True	False	False	False	True	другое
+Северный	3	ж	Инфотекс	1-3 года	более 10 часов	300-500	True	True	0	0	0	1	4	4	3	2	3	3	True	высокая стоимость тарифного плана	True	True	False	False	False	Интернет
+Северный	1	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	0	4	4	3	3	2	3	True	новый безлимитный	True	False	False	False	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	1	4	4	4	4	2	3	True		False		False	False	True	другое
+Северный	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	3	4	4	2	3	2	False		True	False	False	False	False	ТВ
+Русское поле	4	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	1	0	0	4	3	2	3	1	3	False		False	True	False	False	False	Интернет
+Свобода	2	м	Инфотекс	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	3	3	3	3	3	True		True	False	False	False	True	ТВ
+Русское поле	1	м	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	150-300	True	False	0	0	0	0	3	4	3	3	3	3	False		False	True	True	False	True	Интернет
+Центр	1	м	Спарк	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	2	2	2	2	False		True	True	False	False	False	ТВ
+Русское поле	2	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	2	3	3	True	новые предложения	True	True	False	False	False	Интернет
+Западный	3	м	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	1	0	1	4	3	1	3	3	3	False		True	True	False	False	True	Интернет
+Русское поле	3	ж	МТС	1-3 года	1-4 часа	300-500	True	False	0	1	1	0	3	3	4	2	2	2	True		True	True	True	False	True	ТВ
+Русское поле	4	ж	Инфотекс	до 1 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	3	3	3	False		True	True	True	True	False	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	4	3	3	3	3	3	True		True	True	False	False	False	ТВ
+Русское поле	1	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	True	False	1	0	0	1	3	3	3	3	2	3	True		True	True	False	False	False	ТВ
+Северный	1	ж	Инфотекс	1-3 года	более 10 часов	300-500	True		1	0	0	1	4	4	4	4	4	4	True	нашел выгоднее	True	True	True	False	False	ТВ
+Русское поле	2	м	Инфотекс	1-3 года	5-10 часов	300-500	True	False	1	0	0	0	4	4	2	2	3	2	False		True	True	False	False	True	ТВ
+Северный	3	м	МТС	до 1 года	1-4 часа	300-500	True	True	1	0	0	1	3	3	3	3	2	2	False		True	False	True	False	True	Интернет
+Русское поле	1	ж	Спарк	1-3 года	1-4 часа	150-300	True	False	1	0	0	1	4	3	3	3	3	3	False		True	True	False	False	True	ТВ
+Русское поле	2	м	МТС	более 3-х лет	более 10 часов	150-300	True	True	0	0	0	0	3	3	2	3	2	3	True		True	False	False	False	True	другое
+Северный	3	ж	МТС	1-3 года	1-4 часа	более 500	True	True	0	0	0	0	4	4	3	3	2	2	False		False	True	True	False	True	другое
+Северный	4	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	4	2	2	True	много "ел" тот тариф	False	True	True	False	True	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	3	4	1	4	4	2	True	высокая стоимость была	True	True	False	False	False	ТВ
+ул.Дзержинского	1	м	Спарк	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	3	3	2	1	2	True		False	True	False	False	False	Интернет
+Русское поле	1	м	МТС	1-3 года	1-4 часа	более 500	True	False	0	0	0	1	4	3	3	2	2	1	True	предыдущий отменили	True	True	False	False	True	Интернет
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	более 500	True	False											True	предыдущий отменили					True	другое
+Северный	3	ж	МТС	1-3 года	5-10 часов	300-500	True	False	0	0	0	0	4	4	3	3	2	0	True	стоимость ниже	False	True	False	False	True	другое
+Северный	6	ж	МТС	1-3 года	более 10 часов	150-300	True	False	0	0	0	1	4	4	4	3	3	3	True	сменил сам оператор	True	True	False	True	False	ТВ
+Русское поле	5	ж	МТС	более 3-х лет	более 10 часов	150-300	False	False	1	0	0	0	4	2	1	1	1	1	False		True	False	False	True	False	ТВ
+Северный	3	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	0	4	3	1	3	1	2	False		True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	более 3-х лет	более 10 часов	300-500	True	False	1	0	0	0	4	4	3	3	3	2	True	более выгодные предложения	True	True	False	False	True	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	0	4	4	3	2	4	2	False		False	True	False	True	True	Интернет
+Русское поле	1	ж	Инфотекс	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	4	4	2	2	2	3	True	дорогая связь	True	True	False	False	True	Интернет
+Военный городок	1	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	0	4	4	3	0	2	4	True		False	True	False	False	False	Интернет
+Русское поле	2	ж	Спарк	1-3 года	1-4 часа	300-500	True	True	1	0	0	0	4	4	2	2	3	3	False		True	False	True	False	False	ТВ
+Русское поле	3	м	МТС	более 3-х лет	1-4 часа	300-500	True	True											False						False	ТВ
+Северный	1	ж	Инфотекс	1-3 года	более 10 часов	300-500	True	True	1	0	0	0	3	3	3	3	3	3	False		True	True	False	False	True	другое
+Северный	1	ж	МТС	до 1 года	1-4 часа	300-500	True	False	1	0	0	0	4	3	3	2	3	2	True	дешевле	False	True	True	False	True	ТВ
+Северный	3	м	МТС	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	1	3	3	2	3	3	2	False		True	False	False	False	True	Интернет
+Русское поле	4	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	4	4	3	2	2	2	True	дорогой тариф	True	True	False	False	True	другое
+Русское поле	2	ж	Инфотекс	более 3-х лет	более 10 часов	150-300	False	True	1	0	0	1	0	0	0	0	0	0	True		False	True	False	False	True	ТВ
+Северный	1	м	МТС	1-3 года	1-4 часа	более 500	True	True	0	1	0	1	0	0	0	0	0	0	False		True	False	False	False	False	ТВ
+Русское поле	1	м	РОСТЕЛЕКОМ	до 1 года	1-4 часа	300-500	True	True	1	0	0	0	4	4	3	2	2	2	True	стоимость	False	True	False	True	True	ТВ
+Северный	2	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	4	4	1	4	3	3	True		False	True	False	True	False	ТВ
+Северный	3	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	4	3	0	3	3	False		False	False	False	False	True	Интернет
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True	1	0	0	1	3	4	3	4	3	2	True	более выгодные условия	True	True	True	False	True	ТВ
+Русское поле	2	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	False	1	0	0	0	3	3	3	4	2	1	True	более выгодные условия тарифного плана	True	False	False	False	False	другое
+Русское поле	2	м	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	0	4	4	3	4	3	3	True	выгодно	True	True	False	False	False	ТВ
+Русское поле	4	ж	МТС	до 1 года	5-10 часов	300-500	True	False	0	0	0	1	3	3	2	1	1	1	True	дорогой тариф был	False	True	False	False	True	ТВ
+Русское поле	2	м	Инфотекс	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	3	3	2	3	2	2	False		False	False	False	True	True	Интернет
+Русское поле	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	3	2	3	2	2	False		False	False	False	False	True	Интернет
+Северный	1	ж	Инфотекс	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	1	4	4	2	2	3	2	False		True	False	True	False	True	другое
+Русское поле	2	м	МТС	более 3-х лет	1-4 часа	150-300	True	True											False						True	Интернет
+Русское поле	3	ж	МТС	1-3 года	1-4 часа	150-300	True	False	0	0	0	1	4	4	3	3	4	3	False		True	False	True	False	True	ТВ
+Свобода	1	м	МТС	более 3-х лет	до 1 часа	150-300	True	False											False						True	ТВ
+Русское поле	1	м	МТС	1-3 года	1-4 часа	300-500	True	True	0	0	0	1	3	4	3	4	3	3	True		False	False	False	False	False	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	3	3	3	2	1	True	появились более выгодные предложения	True	True	False	False	False	ТВ
+Русское поле	4	ж	Спарк	до 1 года	1-4 часа	150-300	True	True	0	0	0	1	3	4	3	2	2	2	False		True	True	False	False	True	Интернет
+Северный	2	ж	РОСТЕЛЕКОМ	до 1 года	5-10 часов	более 500	True	True	0	0	0	1	4	3	3	3	2	2	False		True	True	False	False	True	другое
+Северный	1	ж	Инфотекс	5 лет	5-10 часов	более 500	True	True											False						True	ТВ
+Северный	1	ж	МТС	от 1 до 3	более 10 часов	150-300	True	False	1	0	0	1	4	3	3	3	2	3	False		True	True	False	False	True	Интернет
+Русское поле	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	3	3	3	4	2	3	True	новый быстрее	True	True	True	True	True	ТВ
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True											True	новый быстрее					True	ТВ
+Русское поле	2	ж	Спарк	1-3 года	5-10 часов	300-500	True	False	1	0	0	1	4	4	2	4	4	1	False		False	False	False	False	True	ТВ
+Русское поле	2	м	Спарк	1-3 года	до 1 часа	более 500	True	False	1	0	1	0	3	4	3	3	4	0	True	высокая оплата за услуги связи	False	False	False	True	False	ТВ
+Русское поле	2	ж	МТС	более 6 лет	5-10 часов	более 500	True	True	1	0	0	1	4	4	2	2	3	3	True	ниже стоимость	False	True	True	False	False	Интернет
+Русское поле	4	м	МТС	более 3-х лет	5-10 часов	300-500	True	False	1	0	0	1	4	3	3	4	3	3	False		True	True	True	False	False	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	до 1 часа	300-500	True	True	1	0	0	1	3	4	2	3	2	2	False		False	False	True	False	False	Интернет
+Северный	1	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	3	1	2	3	2	False		True	True	False	False	True	Интернет
+Северный	1	м	МТС	более 3-х лет	5-10 часов	300-500	True	True											False						True	ТВ
+Русское поле	2	м	МТС	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	3	4	3	4	3	True	высокая стоимость была	False	True	False	True	False	другое
+Русское поле	3	м	МТС	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	2	3	2	2	False		False	False	False	True	False	Интернет
+Северный	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	1	4	4	2	3	2	3	False		True	True	False	False	True	ТВ
+Северный	1	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						True	ТВ
+Центр	3	ж	Инфотекс	1-3 года	более 10 часов	более 500	True	True	0	0	1	1	4	4	0	3	2	3	False		True	False	False	False	False	Интернет
+Русское поле	4	ж	Инфотекс	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	3	3	4	4	3	3	False		True	False	False	True	True	ТВ
+Русское поле	2	ж	Спарк	до 1 года	более 10 часов	300-500	True	True											False						True	другое
+Русское поле	1	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	True	0	0	0	1	4	4	2	3	3	3	False		False	True	False	True	False	ТВ
+Русское поле	1	ж	МТС	до 1 года	5-10 часов	300-500	True	True	1	0	0	0	4	4	2	3	3	3	False		True	True	True	False	True	ТВ
+Северный	2	ж	МТС	3,5 месяца	5-10 часов	300-500	True	False	1	0	0	1	3	3	2	3	3	3	False		True	False	True	False	True	Интернет
+Русское поле	3	ж	Спарк	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	2	2	3	4	True	появился новый более выгодный тариф	True	True	False	False	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True											True	появился новый более выгодный тариф					True	ТВ
+Западный	2	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	3	2	2	True	на более дешевый	True	True	False	True	True	Интернет
+Русское поле	2	ж	Инфотекс	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	0	4	4	1	3	4	2	False		False	True	False	True	False	ТВ
+Русское поле	4	ж	МТС	1-3 года	1-4 часа	150-300	True	True											False						True	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	3	2	4	3	3	True	более привлекательные цены	True	True	False	False	True	Интернет
+Русское поле	1	ж	МТС	более 3-х лет	1-4 часа	более 500	True	True	0	0	0	0	4	4	2	1	3	0	True	дорогой был	False	True	False	True	True	другое
+Русское поле	1	м	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	3	4	2	3	3	3	True	тарифный план стал архивным	True	False	True	False	False	ТВ
+Северный	2	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	1	4	3	2	1	3	2	True	не помню	True	False	False	False	True	Интернет
+Русское поле	3	м	Инфотекс	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	4	4	1	3	1	1	False		True	True	False	False	True	ТВ
+Русское поле	1	м	Инфотекс	1-3 года	1-4 часа	более 500	True	True	1	0	0	0	4	3	3	3	2	0	True	стоимость ниже	True	True	False	False	True	Интернет
+Русское поле	1	ж	МТС	до 1 года	1-4 часа	150-300	True	False	0	1	0	1	4	3	4	4	4	4	True		True	True	False	False	True	Интернет
+Русское поле	3	м	Спарк	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	3	4	3	3	3	3	False		False	True	False	False	False	Интернет
+Русское поле	4	м	Спарк	более 3-х лет	5-10 часов	более 500	True	True	1	0	0	1	4	0	4	4	4	4	True	дорого	True	False	True	False	True	ТВ
+Русское поле	2	м	МТС	1-3 года	5-10 часов	более 500	True	True											True						True	Интернет
+Русское поле	1	м	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	1	0	4	4	2	3	4	3	True	стоимость	False	True	False	False	True	ТВ
+Русское поле	1	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	1	3	3	3	False		False	True	False	True	False	ТВ
+Русское поле	2	м	МТС	1-3 года	5-10 часов	300-500	False	True	1	0	0	1	3	3	2	3	3	2	True	более выгодное ценовое соотношение на услуги	False	False	False	True	False	другое
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	2	1	1	1	False		True	True	False	False	True	ТВ
+Русское поле	2	ж	МТС	1-3 года	1-4 часа	150-300	True	False	0	0	0	1	4	4	4	4	2	2	True	появление нового, более выгодного тарифа	True	True	False	False	True	ТВ
+Русское поле	2	м	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	3	3	2	3	2	2	False		True	False	False	True	False	другое
+Русское поле	2	м	Инфотекс	более 3-х лет	более 10 часов	более 500	False	True	0	1	1	1	1	1	4	4	4	4	True	быстрее	True	False	False	False	True	Интернет
+Свобода	4	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	4	3	2	4	4	True	дешевле стал и безлим	True	True	False	False	True	ТВ
+Русское поле	2	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	3	3	2	3	2	3	True	не подходил	False	False	True	False	False	ТВ
+Русское поле	1	м	МТС	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	4	4	3	3	2	2	False		False	True	True	False	False	Интернет
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	300-500	True	True	0	0	0	1	4	4	3	2	2	1	False		False	False	False	True	True	ТВ
+Русское поле	2	ж	Спарк	1-3 года	более 10 часов	300-500	True	True											False						True	Интернет
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	3	3	2	3	2	True	дешевле	True	True	False	False	False	ТВ
+Русское поле	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	True											True	дешевле					True	ТВ
+Северный	1	ж	МТС	1-3 года	5-10 часов	300-500	True	False	1	0	0	0	3	3	2	3	2	2	False		False	True	False	True	False	другое
+Русское поле	3	ж	Спарк	1-3 года	1-4 часа	300-500	True	True	0	0	0	0	4	4	3	4	3	3	True	не устраивала стоимость интернета	False	True	True	False	True	ТВ
+Свобода	4	ж	МТС	более 3-х лет	5-10 часов	300-500	True	False	1	0	0	1	4	3	2	3	3	1	True	дорого	True	True	False	False	True	Интернет
+Русское поле	2	м	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	3	2	2	3	2	True	дорогой был	True	False	False	True	True	ТВ
+Русское поле	1	ж	МТС	1-3 года	до 1 часа	300-500	True	True											True						True	другое
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	3	4	3	2	3	True	стоимость	False	True	False	False	True	ТВ
+Северный	2	ж	МТС	1-3 года	5-10 часов	более 500	True	True	1	0	0	1	4	3	2	2	2	3	True	захотелось	True	True	False	False	True	ТВ
+Русское поле	3	м	РОСТЕЛЕКОМ	6 лет	1-4 часа	150-300	True	True	0	0	0	0	4	4	4	4	4	4	True	не выгодно	True	False	False	False	True	другое
+Русское поле	2	м	РОСТЕЛЕКОМ	до 1 года	1-4 часа	150-300	True	True	0	0	0	0	4	4	4	4	4	4	True	не выгодно	True	False	False	False	True	ТВ
+Северный	2	м	Инфотекс	до 1 года	1-4 часа	более 500	True	True	1	0	0	0	3	4	0	0	0	0	True		True	True	True	False	True	Интернет
+Северный	2	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	False	0	0	0	0	3	2	3	3	2	3	True		False	False	False	False	True	ТВ
+Русское поле	4	ж	МТС	до 1 года	5-10 часов	более 500	True	True	1	0	0	1	4	3	2	2	2	2	True	стоимость	True	False	True	False	True	ТВ
+Русское поле	2	м	МТС	более 3-х лет	1-4 часа	более 500	True	True	1	0	0	0	3	3	3	0	4	4	True	поменял на более выгодный	True	True	True	False	True	другое
+Русское поле	1	м	Спарк	1-3 года	1-4 часа	300-500	True	False	0	0	0	0	3	3	3	2	2	2	True	хотелось дешевле	True	True	False	False	True	Интернет
+Северный	1	ж	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	0	3	3	1	1	1	1	False		False	False	False	True	False	Интернет
+ул.Дзержинского	2	ж	Инфотекс	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	2	3	3	3	False		True	True	False	False	True	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	2	3	3	3	False		False	False	False	False	True	другое
+Русское поле	1	ж	РОСТЕЛЕКОМ	более 3-х лет	более 10 часов	300-500	True	False	0	0	0	1	4	3	1	2	2	2	False		True	False	False	False	False	ТВ
+Северный	1	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	3	4	4	3	False		True	True	False	True	True	другое
+Русское поле	3	ж	Инфотекс	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	1	3	3	2	2	4	1	True	устаревший	True	True	False	False	True	другое
+Русское поле	4	м	МТС	более 3-х лет	1-4 часа	более 500	True	False	1	0	0	0	4	4	1	4	2	3	False		False	True	True	False	True	Интернет
+Северный	2	ж	Инфотекс	до 1 года	5-10 часов	300-500	True	False	0	0	0	1	3	4	2	2	3	2	True		True	True	False	False	False	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	1-4 часа	300-500	True	False	0	0	0	1	3	3	3	3	3	3	False		True	True	False	False	False	Интернет
+Русское поле	1	ж	Спарк	более 3-х лет	1-4 часа	более 500	True	True	1	0	0	1	4	3	2	3	2	2	False		False	True	False	True	False	Интернет
+Северный	2	ж	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	3	3	False		False	True	True	False	True	другое
+Северный	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						True	Интернет
+Северный	2	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	3	3	False		False	True	False	False	True	Интернет
+Северный	2	м	Спарк	более 3-х лет	5-10 часов	300-500	True	True											False						True	Интернет
+Центр	2	м	Инфотекс	1-3 года	1-4 часа	150-300	True	True	1	0	0	0	4	4	3	2	3	3	False		False	True	True	False	True	Интернет
+Северный	1	м	Спарк	1-3 года	1-4 часа	300-500	True	True											False						True	ТВ
+Северный	1	м	МТС	1-3 года	1-4 часа	300-500	True	True											False						True	другое
+Северный	3	м	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	2	3	3	False		True	True	False	False	True	Интернет
+Северный	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	1	0	0	1	4	3	3	2	3	3	False		False	True	True	False	True	Интернет
+Северный	3	ж	Инфотекс	1-3 года	1-4 часа	300-500	True	True											False						True	Интернет
+Северный	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						True	Интернет
+Центр	2	ж	МТС	1-3 года	1-4 часа	300-500	True	True	1	0	0	1	4	4	3	2	3	2	False		True	False	True	False	True	другое
+Русское поле	4	м	Инфотекс	более 3-х лет	5-10 часов	300-500	True	True											False						True	другое
+Русское поле	2	м	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	2	3	2	False		True	True	False	False	True	Интернет
+Центр	1	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	4	4	3	2	2	2	True	более выгодный тарифный план	False	False	True	False	True	другое
+Центр	1	ж	Спарк	более 3-х лет	5-10 часов	300-500	True	True											True						True	Интернет
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	более 500	True	True	1	1	0	1	4	4	3	2	3	3	False		False	False	True	True	True	другое
+Северный	3	м	Спарк	1-3 года	5-10 часов	300-500	True	True	1	0	0	1	3	4	3	1	0	1	True	качество связи	True	False	False	False	True	Интернет
+Северный	1	ж	Инфотекс	более 3-х лет	1-4 часа	150-300	True	True	1	0	0	1	4	4	4	3	4	4	False		False	False	True	True	True	Интернет
+Северный	1	ж	Спарк	более 3-х лет	1-4 часа	150-300	True	True											False						True	ТВ
+Северный	3	ж	МТС	1-3 года	1-4 часа	150-300	True	True											False						True	ТВ
+Русское поле	4	ж	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	1	3	4	2	3	2	2	False		True	False	False	True	False	ТВ
+Русское поле	2	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	1	0	1	3	3	2	3	3	2	True	тарифный план был в долларах	True	False	False	False	True	ТВ
+Западный	1	ж	МТС	до 1 года	более 10 часов	300-500	True	True	0	0	0	1	4	4	1	2	3	2	False		True	True	False	True	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	2	3	3	3	True	новые предложения	True	True	False	True	True	Интернет
+Русское поле	2	ж	Спарк	более 3-х лет	до 1 часа	300-500	True	True	0	0	0	0	4	3	1	4	3	1	True	дешевле	True	False	False	True	False	Интернет
+Русское поле	3	м	МТС	более 3-х лет	более 10 часов	300-500	True	True											True	дешевле					True	Интернет
+Западный	2	м	МТС	1-3 года	более 10 часов	более 500	True	True	1	0	0	1	4	4	1	3	1	1	True	дешевле	True	True	False	True	True	Интернет
+Русское поле	2	ж	Спарк	до 1 года	более 10 часов	более 500	True	True											True	дешевле					True	Интернет
+Свобода	2	ж	МТС	до 1 года	5-10 часов	300-500	True	False	1	0	0	1	3	3	3	4	4	3	True	архивный	False	False	True	True	True	ТВ
+Русское поле	1	м	МТС	более 3-х лет	5-10 часов	300-500	True	True											True						True	ТВ
+Свобода	1	м	МТС	1-3 года	1-4 часа	300-500	True	True	1	1	0	1	3	3	2	3	3	2	True	дешевле	True	True	False	False	False	другое
+Русское поле	3	ж	Инфотекс	6 лет	1-4 часа	более 500	True	True	0	0	0	1	3	3	2	3	2	2	True	цена	True	True	False	False	False	Интернет
+Свобода	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	3	3	2	2	3	3	False		True	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	1-3 года	5-10 часов	300-500	True	True											False						True	Интернет
+Свобода	3	ж	Спарк	1-3 года	5-10 часов	300-500	True	True	0	0	0	1	3	3	3	3	3	2	False		True	False	False	True	False	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	300-500	True	False	0	0	0	0	4	4	2	3	3	2	False		False	True	False	False	True	ТВ
+Западный	4	ж	МТС	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	4	4	3	3	4	1	False		True	False	False	False	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	более 10 часов	более 500	True	False	0	0	0	0	4	3	3	2	3	2	False		True	True	False	False	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	4	3	3	True	выгоднее	True	False	False	True	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	3	3	3	3	True	закончился срок действ	True	True	False	False	False	другое
+Русское поле	2	ж	МТС	более 3-х лет	5-10 часов	150-300	True	True	1	0	0	1	4	3	4	3	4	3	True	истек срок	True	True	False	True	False	Интернет
+Русское поле	3	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	3	2	3	2	2	True	выгоднее	True	True	False	False	False	Интернет
+Русское поле	1	ж	Спарк	1-3 года	5-10 часов	300-500	True	True											True	выгоднее					False	ТВ
+Русское поле	1	ж	МТС	1-3 года	5-10 часов	300-500	True	True											True	выгоднее					False	ТВ
+Северный	3	ж	РОСТЕЛЕКОМ	1-3 года	более 10 часов	150-300	True	False	0	0	0	0	4	4	3	3	3	2	False		True	False	False	True	True	другое
+Северный	4	ж	МТС	1-3 года	более 10 часов	150-300	True	True											False						True	Интернет
+Северный	2	ж	Инфотекс	1-3 года	1-4 часа	300-500	True	False	0	0	0	0	4	3	4	4	4	3	True	выгоднее	True	True	False	False	True	другое
+Северный	1	ж	МТС	более 3-х лет	более 10 часов	300-500	True	True											True	выгоднее					True	ТВ
+Русское поле	1	ж	Инфотекс	1-3 года	5-10 часов	более 500	True	False	0	0	0	1	4	4	2	4	2	3	True	дорого	False	False	False	False	True	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	4	2	3	2	3	False		True	False	False	False	False	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	4	4	4	4	4	3	True	стоимость	True	True	False	False	True	другое
+ул.Дзержинского	2	ж	Инфотекс	1-3 года	1-4 часа	более 500	True	True	0	0	0	1	4	4	4	1	3	3	True	более выгодный	True	True	False	False	True	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	150-300	True	False	1	0	0	0	4	4	1	1	1	1	False		False	False	True	True	True	другое
+Русское поле	2	м	Спарк	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	0	3	4	3	3	3	3	True	проводной сделал	True	False	False	False	False	ТВ
+Русское поле	1	ж	МТС	1-3 года	более 10 часов	более 500	True	True	0	0	0	0	4	3	4	4	4	4	True	Выгоднее	True	False	False	False	True	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	более 10 часов	более 500	True	False	0	0	0	0	2	4	2	2	3	2	True	Выгоднее	False	False	False	True	False	ТВ
+Русское поле	3	м	МТС	более 3-х лет	более 10 часов	300-500	True	True	0	0	0	1	4	4	3	2	2	2	True	цена высокая и плох.кач	True	False	False	False	True	ТВ
+ул.Дзержинского	2	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	1	0	0	4	3	3	3	3	3	True	выгоднее	False	True	False	True	True	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	5-10 часов	150-300	True	False	0	0	0	0	4	3	2	2	2	2	False		False	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	более 3-х лет	более 10 часов	более 500	True	True	0	0	0	1	3	4	3	2	2	3	False		True	False	True	False	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	300-500	True	True	0	0	0	0	4	4	0	0	0	0	True	выгоднее	True	True	False	False	True	другое
+Русское поле	4	ж	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	300-500	False	True	0	0	0	1	4	4	3	3	3	3	True	выгоднее	False	False	False	False	False	ТВ
+Западный	2	ж	РОСТЕЛЕКОМ	до 1 года	5-10 часов	150-300	True	False	0	0	0	0	4	4	2	4	2	2	False		True	True	False	False	True	ТВ
+Русское поле	1	ж	Спарк	более 3-х лет	1-4 часа	300-500	True	True	1	0	0	1	3	3	2	2	1	2	True	выгоднее	True	False	True	False	False	ТВ
+Русское поле	1	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True	1	0	0	1	4	4	3	3	2	2	False		False	True	True	False	True	ТВ
+Русское поле	2	ж	Спарк	до 1 года	более 10 часов	более 500	True	True	0	0	0	1	3	4	1	2	2	2	False		True	False	False	True	False	ТВ
+Русское поле	3	м	РОСТЕЛЕКОМ	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	0	4	4	2	3	2	2	False		True	False	False	False	True	Интернет
+Русское поле	1	м	РОСТЕЛЕКОМ	до 1 года	более 10 часов	более 500	True	True	0	0	0	0	4	4	3	4	3	2	True	выгоднее	True	False	False	False	True	ТВ
+Западный	1	ж	Инфотекс	более 3-х лет	более 10 часов	более 500	True	True											True	выгоднее					True	ТВ
+Русское поле	3	ж	РОСТЕЛЕКОМ	1-3 года	1-4 часа	300-500	True	True	1	0	0	0	4	4	3	2	2	2	False		False	True	True	False	False	Интернет
+Русское поле	4	ж	МТС	1-3 года	5-10 часов	300-500	True	True	1	1	0	0	4	3	2	2	2	2	False		True	False	True	False	False	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	до 1 года	более 10 часов	300-500	True	True	0	0	0	0	3	4	3	4	4	3	True		True	True	False	False	False	Интернет
+Западный	1	ж	МТС	более 3-х лет	до 1 часа	300-500	True	True	1	0	0	0	3	4	4	3	4	3	True	выгоднее	True	True	False	False	True	ТВ
+Русское поле	1	ж	МТС	более 3-х лет	5-10 часов	300-500	True	True	0	0	0	1	4	4	3	2	2	2	True	выгоднее	True	True	False	False	False	Интернет
+Русское поле	2	ж	РОСТЕЛЕКОМ	более 3-х лет	5-10 часов	более 500	True	True	0	0	1	1	3	3	2	1	1	1	True	выгоднее	True	True	False	False	True	ТВ
+Русское поле	3	ж	МТС	1-3 года	до 1 часа	более 500	True	True											True	выгоднее					True	ТВ
+Русское поле	2	ж	РОСТЕЛЕКОМ	1-3 года	5-10 часов	300-500	True	True	0	0	0	0	3	4	1	2	2	2	False		True	True	False	False	False	ТВ
+Западный	2	ж	МТС	более 3-х лет	более 10 часов	300-500	True	False	0	0	0	1	4	3	4	4	4	3	True	выгоднее	True	False	False	True	False	ТВ
+Русское поле	2	ж	МТС	более 3-х лет	1-4 часа	150-300	True	True	0	0	0	1	4	3	2	1	2	2	True	выгоднее	True	False	False	True	True	ТВ
+Свобода	1	ж	Спарк	более 3-х лет	5-10 часов	более 500	True	True	0	0	0	1	3	3	2	3	2	2	True	выгоднее	True	False	False	True	True	ТВ
